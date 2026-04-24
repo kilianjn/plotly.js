@@ -206,7 +206,7 @@ The `mapbox` partial bundle contains trace modules `choroplethmapbox`, `densitym
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 4.5 MB | 1.9 MB | 579.3 kB |
+| 4.5 MB | 1.9 MB | 579.2 kB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-mapbox-3.4.0.js

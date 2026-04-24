@@ -35886,9 +35886,7 @@ var Plotly = (() => {
         var gd = dragOptions.gd;
         function redraw() {
           displayOutlines(polygons, outlines, dragOptions, nCalls++);
-          if (pointsOnEllipse(polygons[0]) || pointsOnRectangle(polygons[0]) || dragOptions.hasText) {
-            update({ redrawing: true });
-          }
+          update({ redrawing: true });
         }
         function update(opts) {
           var updateObject = {};
